@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<title>Pro Image Editor</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+  <h1>🎨 Pro Image Editor</h1>
+
+  <input type="file" id="upload" accept="image/*">
+
+  <canvas id="canvas"></canvas>
+
+  <div class="controls">
+
+    <div class="slider-control">
+      <label>Brightness</label>
+      <input type="range" id="brightness" min="50" max="150" value="100">
+    </div>
+
+    <div class="slider-control">
+      <label>Contrast</label>
+      <input type="range" id="contrast" min="50" max="150" value="100">
+    </div>
+
+    <div class="slider-control">
+      <label>Blur</label>
+      <input type="range" id="blur" min="0" max="10" value="0">
+    </div>
+
+    <div class="text-control">
+      <input type="text" id="textInput" placeholder="Text yozing...">
+    </div>
+
+    <div class="buttons">
+      <button id="rotateBtn">🔄 Rotate</button>
+      <button id="cropBtn">✂️ Crop</button>
+      <button id="colorToggle">⚪/🌈 Color Toggle</button>
+      <button id="resetBtn">🧹 Tazalash</button>
+      <button id="download">⬇️ Download</button>
+    </div>
+
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
+
+
+
+
